@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara in Numbers — Indonesia National Statistics</title>
+<meta name="description" content="Indonesia in numbers: population, economy, health, education and all 38 provinces — official estimates, charts and tables that work offline.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/"><b>Nusantara in Numbers</b><span>Statistics Indonesia</span></a>
+    <nav class="mainnav" id="nav">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/people" data-route="people">People</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/compare" data-route="compare">Compare</a>
+      <a href="#/about" data-route="about">About</a>
+    </nav>
+    <form class="searchbox" id="topSearch" role="search">
+      <input type="search" id="topQuery" placeholder="Search a province…" aria-label="Search a province">
+      <button type="submit">Find</button>
+    </form>
+  </div>
+</header>
+<main class="wrap" id="app" aria-live="polite"></main>
+<footer class="site">
+  <div class="wrap">
+    <b>Nusantara in Numbers</b> — an independent statistics site. Figures are published
+    official estimates (BPS Statistics Indonesia, World Bank, Bank Indonesia, APJII),
+    rounded for display and labelled with their year. Not affiliated with BPS.
+    Last updated 28 November 2026.
+  </div>
+</footer>
+</body>
+</html>
